@@ -1,0 +1,8 @@
+[23:38:59][PluginLoader][WARNING] Plugins directory not found.
+[23:38:59][ProcessManager][WARNING] Failed to read PIDs: pid-list.txt (Systém nemùže nalézt uvedený soubor)
+[23:38:59][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/restful-api-server-config/-/raw/main/test-config-6.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[23:38:59][NATTCore][INFO] Working directory path: C:\Users\ASUS\Desktop\Vysoka-Skola\3_Tretak\Vyvoj_sitovych_aplikaci\ukoly\restful-api-server-main
+[23:38:59][NATTCore][INFO] Start loading of the configuration file ...
